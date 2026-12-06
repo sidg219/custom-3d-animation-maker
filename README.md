@@ -1,23 +1,23 @@
 # Custom 3D Animation Maker
 
-A general VideoExpress workflow for custom 3D animated videos built from uploaded character references and a user-supplied theme. It is especially suited to South Asian characters, Indian and wider South Asian mythology, folklore, festivals, fantasy and family storytelling, while remaining open to characters and worlds from anywhere.
+A general VideoExpress workflow for custom 3D animated videos built from uploaded character references and a user-supplied theme.
 
-Each request produces one detailed Markdown production packet: series and character locks, voice settings, a full scene plan, then a complete scene-by-scene image prompt immediately followed by its paired image-to-multishot VideoExpress prompt for manual production.
+## Default workflow
 
-## Defaults
-
-- Format: 9:16 vertical unless specified otherwise
-- Style: custom 3D animation
-- Cast: uploaded character references when provided
-- Themes: South Asian mythology, folklore, culture, fantasy and global stories
-- Voices: specified by the user and locked across the episode
-- Delivery: sequential image prompt → paired VideoExpress multishot prompt
+- 9:16 vertical unless specified otherwise
+- Custom 3D animation with locked characters, worlds, styles and voices
+- Exact 10-second scenes by default
+- Every scene: Text-to-Image prompt followed immediately by a true 10-second Image-to-Video multishot prompt
+- Motion must be visible: body movement, expressions, hands, cloth, props, animals, weather and motivated camera movement
+- Static poses, slideshow motion, zoom-only motion, particle-only motion and rain-only motion are not acceptable
+- Narration remains separate from all visual prompts
+- Compile one continuous, scene-aligned narration track in VoiSpark and verify its duration before final delivery
 
 ## Files
 
 | File | Purpose |
 |---|---|
-| SYSTEM_PROMPT.md | Full custom 3D animation workflow |
+| SYSTEM_PROMPT.md | Full custom 3D animation workflow and default motion/narration rules |
 | CHARACTER_REGISTRY.md | Persistent character and reference-image records |
 | VOICE_REGISTRY.md | Persistent voice assignments |
 | SERIES_REGISTRY.md | Recurring series, worlds and style locks |
